@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <title>Shajara daraxti</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>SHAJARA RO‘YXATI</h1>
+
+<form onsubmit="return false;">
+  <input type="text" id="name" placeholder="Ism">
+  <input type="text" id="surname" placeholder="Familiya">
+  <input type="date" id="birth">
+  <input type="text" id="address" placeholder="Yashash manzil">
+
+  <select id="dayType">
+    <option value="">Toq/Juft kun</option>
+    <option value="Toq">Toq</option>
+    <option value="Juft">Juft</option>
+  </select>
+
+  <input type="time" id="time">
+  <input type="text" id="phone" placeholder="Telefon">
+  
+  <select id="gender">
+    <option value="">Jinsi</option>
+    <option value="Erkak">Erkak</option>
+    <option value="Ayol">Ayol</option>
+  </select>
+</form>
+
+<button onclick="addElement()">Kiritish</button>
+
+<div id="tree" style="display:none;"></div>
+
+<form onsubmit="return false;">
+  <input type="text" placeholder="Qidirayotgan ismni kiriting" id="findtext">
+</form>
+<button onclick="findMember()">Tekshirish</button>
+
+<div id="sresult">Not found</div>
+
+<script src="app.js"></script>
+</body>
+</html>
